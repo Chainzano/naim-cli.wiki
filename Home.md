@@ -2,7 +2,7 @@
 
 NAIM CLI is the command-line program for NAIM. It runs the controller, the managed host service, and an MCP server. Operators can use the program to find and run controller operations.
 
-The program uses the SDK from [NAIM Core](https://github.com/Chainzano/naim-node). The [Web UI](https://github.com/Chainzano/naim-web-ui) connects to the same controller.
+The program uses the SDK from [NAIM Core](https://github.com/Chainzano/naim-core). The [Web UI](https://github.com/Chainzano/naim-web-ui) connects to the same controller.
 
 ## Guides
 
